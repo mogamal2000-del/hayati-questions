@@ -131,7 +131,7 @@ main { max-width: 640px; margin: 0 auto; padding: 12px 14px 120px; }
 .hero-emoji { font-size: 56px; }
 .hero h1 { font-size: 26px; }
 .hero p { color: var(--muted); }
-.steps { padding-inline-start: 20px; margin: 0 0 8px; }
+.steps { padding-inline-start: 24px; margin: 0 0 8px; list-style-type: arabic-indic; }
 .hero-card {
   background: linear-gradient(135deg, #5b3fd0, #8e5ce8); color: #fff; border-radius: 20px; padding: 16px; margin: 10px 0;
 }
