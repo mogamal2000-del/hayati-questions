@@ -12,7 +12,6 @@
   ],
   "courses": [
     {"id": "elzero", "cat": "programming", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@ElzeroWebSchool"], "note": "HTML وCSS وJavaScript وPython وغيرهم من الصفر، كل لغة في كورس كامل بالعربي."},
-    {"id": "tarmeez", "cat": "programming", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@TarmeezAcademy"], "note": "أكاديمية ترميز: أساسيات البرمجة وتطوير الويب والتطبيقات بالعربي."},
     {"id": "adelnasim", "cat": "programming", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@AdelNasim"], "note": "كورسات برمجة بالمصري: C++ وPython وهياكل البيانات."},
     {"id": "cs50-2026", "cat": "programming", "l": "en", "kind": "video", "urls": ["https://www.youtube.com/watch?v=gmuTjeQUbTM"], "note": "كورس هارفارد CS50 كامل (نسخة ٢٠٢٦) في فيديو واحد ٢٥ ساعة، أشهر مدخل لعلوم الحاسب."},
     {"id": "cs50", "cat": "programming", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@cs50"], "note": "قناة CS50 من هارفارد: كورسات Python وSQL والويب والذكاء الاصطناعي."},
@@ -25,7 +24,7 @@
     {"id": "excelisfun", "cat": "office", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@excelisfun"], "note": "أكبر مكتبة شروحات إكسيل: من الأساسيات لحد الاحتراف."},
 
     {"id": "zamerican", "cat": "english", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@zAmericanEnglish"], "note": "إبراهيم عادل: الإنجليزي من الصفر للطلاقة بالشرح العربي."},
-    {"id": "droos", "cat": "english", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@DroosOnline", "https://www.youtube.com/@AhmedAbouzaid"], "note": "دروس أونلاين (أحمد أبو زيد): إنجليزي ومهارات بطريقة سهلة."},
+    {"id": "droos", "cat": "english", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@droosonline4u"], "note": "دروس أونلاين (أحمد أبو زيد): إنجليزي ومهارات بطريقة سهلة."},
     {"id": "letspractice", "cat": "english", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@الانجليزية"], "note": "Let's Practice English: محادثات ومفردات بالترجمة العربي."},
     {"id": "bbcle", "cat": "english", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@bbclearningenglish"], "note": "بي بي سي لتعليم الإنجليزي: درس جديد كل يوم."},
     {"id": "lucy", "cat": "english", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@EnglishwithLucy"], "note": "نطق وقواعد ومفردات بالإنجليزي البريطاني."},
@@ -33,7 +32,7 @@
 
     {"id": "gfxmentor", "cat": "design", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@gfxmentor"], "note": "فوتوشوب وإليستريتور وأساسيات التصميم الجرافيكي."},
     {"id": "canva", "cat": "design", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@canva"], "note": "تصميم سهل بـ Canva للسوشيال والعروض."},
-    {"id": "droos-design", "cat": "design", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@DroosOnline", "https://www.youtube.com/@AhmedAbouzaid"], "note": "شروحات تصميم وفوتوشوب بالعربي."},
+    {"id": "droos-design", "cat": "design", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@droosonline4u"], "note": "شروحات تصميم وفوتوشوب بالعربي."},
 
     {"id": "3b1b", "cat": "ai", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@3blue1brown"], "note": "الشبكات العصبية والرياضيات اللي ورا الذكاء الاصطناعي بالرسوم."},
     {"id": "karpathy", "cat": "ai", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@AndrejKarpathy"], "note": "إزاي النماذج اللغوية بتتبني من الصفر."},

@@ -89,6 +89,8 @@ def load_json(name, default):
 
 
 def get(url, limit=None, tries=3):
+    # Arabic in a link (a channel's handle) is sent percent-encoded.
+    url = urllib.parse.quote(url, safe=":/?&=@%#+,;~")
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
