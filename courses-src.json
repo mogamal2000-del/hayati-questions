@@ -1,0 +1,55 @@
+{
+  "note": "Hand-picked free courses on YouTube. Each link is checked every week (tools/build_catalog.py); a dead one is left out. kind: channel (opens its playlists), playlist or video. urls: tried in order, the first that works is kept.",
+  "categories": [
+    {"key": "programming", "title": "البرمجة", "emoji": "💻"},
+    {"key": "office", "title": "إكسيل وأوفيس", "emoji": "📊"},
+    {"key": "english", "title": "الإنجليزي", "emoji": "🇬🇧"},
+    {"key": "design", "title": "التصميم", "emoji": "🎨"},
+    {"key": "ai", "title": "الذكاء الاصطناعي", "emoji": "🤖"},
+    {"key": "money", "title": "الفلوس والبيزنس", "emoji": "💼"},
+    {"key": "skills", "title": "مهارات وثقافة", "emoji": "🧠"},
+    {"key": "study", "title": "للطلبة", "emoji": "📚"}
+  ],
+  "courses": [
+    {"id": "elzero", "cat": "programming", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@ElzeroWebSchool"], "note": "HTML وCSS وJavaScript وPython وغيرهم من الصفر، كل لغة في كورس كامل بالعربي."},
+    {"id": "tarmeez", "cat": "programming", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@TarmeezAcademy"], "note": "أكاديمية ترميز: أساسيات البرمجة وتطوير الويب والتطبيقات بالعربي."},
+    {"id": "adelnasim", "cat": "programming", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@AdelNasim"], "note": "كورسات برمجة بالمصري: C++ وPython وهياكل البيانات."},
+    {"id": "cs50-2026", "cat": "programming", "l": "en", "kind": "video", "urls": ["https://www.youtube.com/watch?v=gmuTjeQUbTM"], "note": "كورس هارفارد CS50 كامل (نسخة ٢٠٢٦) في فيديو واحد ٢٥ ساعة، أشهر مدخل لعلوم الحاسب."},
+    {"id": "cs50", "cat": "programming", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@cs50"], "note": "قناة CS50 من هارفارد: كورسات Python وSQL والويب والذكاء الاصطناعي."},
+    {"id": "freecodecamp", "cat": "programming", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@freecodecamp"], "note": "مئات الكورسات الكاملة المجانية في كل لغات البرمجة."},
+    {"id": "mosh", "cat": "programming", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@programmingwithmosh"], "note": "شرح بسيط ومنظم للمبتدئين: Python وJavaScript وSQL."},
+
+    {"id": "m3aarf", "cat": "office", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@M3aarf", "https://www.youtube.com/@m3aarf"], "note": "معارف: كورسات أوفيس وإكسيل ومهارات بالعربي."},
+    {"id": "kevin", "cat": "office", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@KevinStratvert"], "note": "أوفيس كله: إكسيل ووورد وباوربوينت وويندوز، خطوة بخطوة."},
+    {"id": "leila", "cat": "office", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@LeilaGharani"], "note": "إكسيل متقدم وPower BI ودوال وجداول ديناميكية."},
+    {"id": "excelisfun", "cat": "office", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@excelisfun"], "note": "أكبر مكتبة شروحات إكسيل: من الأساسيات لحد الاحتراف."},
+
+    {"id": "zamerican", "cat": "english", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@zAmericanEnglish"], "note": "إبراهيم عادل: الإنجليزي من الصفر للطلاقة بالشرح العربي."},
+    {"id": "droos", "cat": "english", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@DroosOnline", "https://www.youtube.com/@AhmedAbouzaid"], "note": "دروس أونلاين (أحمد أبو زيد): إنجليزي ومهارات بطريقة سهلة."},
+    {"id": "letspractice", "cat": "english", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@الانجليزية"], "note": "Let's Practice English: محادثات ومفردات بالترجمة العربي."},
+    {"id": "bbcle", "cat": "english", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@bbclearningenglish"], "note": "بي بي سي لتعليم الإنجليزي: درس جديد كل يوم."},
+    {"id": "lucy", "cat": "english", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@EnglishwithLucy"], "note": "نطق وقواعد ومفردات بالإنجليزي البريطاني."},
+    {"id": "englishclass101", "cat": "english", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@EnglishClass101"], "note": "دروس قصيرة منظمة لكل المستويات."},
+
+    {"id": "gfxmentor", "cat": "design", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@gfxmentor"], "note": "فوتوشوب وإليستريتور وأساسيات التصميم الجرافيكي."},
+    {"id": "canva", "cat": "design", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@canva"], "note": "تصميم سهل بـ Canva للسوشيال والعروض."},
+    {"id": "droos-design", "cat": "design", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@DroosOnline", "https://www.youtube.com/@AhmedAbouzaid"], "note": "شروحات تصميم وفوتوشوب بالعربي."},
+
+    {"id": "3b1b", "cat": "ai", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@3blue1brown"], "note": "الشبكات العصبية والرياضيات اللي ورا الذكاء الاصطناعي بالرسوم."},
+    {"id": "karpathy", "cat": "ai", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@AndrejKarpathy"], "note": "إزاي النماذج اللغوية بتتبني من الصفر."},
+    {"id": "deeplearningai", "cat": "ai", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@Deeplearningai"], "note": "كورسات قصيرة في الذكاء الاصطناعي والـ Prompt Engineering."},
+    {"id": "cs50ai", "cat": "ai", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@cs50"], "note": "CS50 AI من هارفارد على نفس القناة."},
+
+    {"id": "twocents", "cat": "money", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@TwoCentsPBS"], "note": "إدارة الفلوس الشخصية والادخار والاستثمار ببساطة."},
+    {"id": "khan-finance", "cat": "money", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@khanacademy"], "note": "خان أكاديمي: الاقتصاد والمحاسبة والمالية."},
+
+    {"id": "egychology", "cat": "skills", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@Egychology"], "note": "علم نفس وتاريخ وفلسفة بالمصري."},
+    {"id": "tedd", "cat": "skills", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@TEDEd"], "note": "دروس قصيرة مرسومة في كل حاجة."},
+    {"id": "crashcourse", "cat": "skills", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@crashcourse"], "note": "كورسات كاملة قصيرة: علوم وتاريخ ومهارات مذاكرة."},
+    {"id": "aliabdaal", "cat": "skills", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@aliabdaal"], "note": "الإنتاجية وتنظيم الوقت والمذاكرة الذكية."},
+
+    {"id": "nafham", "cat": "study", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@nafham", "https://www.youtube.com/@Nafham"], "note": "نفهم: شروحات المناهج المصرية لكل المراحل."},
+    {"id": "khanarabi", "cat": "study", "l": "ar", "kind": "channel", "urls": ["https://www.youtube.com/@KhanAcademyArabi", "https://www.youtube.com/user/KhanAcademyArabi"], "note": "خان أكاديمي بالعربي: رياضيات وعلوم."},
+    {"id": "khan", "cat": "study", "l": "en", "kind": "channel", "urls": ["https://www.youtube.com/@khanacademy"], "note": "رياضيات وعلوم لكل السنين، بالإنجليزي."}
+  ]
+}
